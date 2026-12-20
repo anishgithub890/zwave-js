@@ -184,6 +184,9 @@ jobs:
       with:
         node-version: ${{ matrix.node-version }}
 
+    - name: Check runtime dependencies
+      run: yarn ts maintenance/checkRuntimeDependencies.ts
+
     - name: Run linters
       run: yarn run lint $TURBO_FLAGS
 

@@ -35,15 +35,15 @@
     "bootstrap": "yarn build",
     "clean": "del-cli build/ \"*.tsbuildinfo\""
   },
-  "devDependencies": {
-    "@alcalzone/esm2cjs": "^1.4.2",
+  "dependencies": {
+    "@oxlint/plugins": "^1.89.0",
     "@typescript-eslint/utils": "^8.71.1",
-    "@typescript/native": "npm:typescript@7.0.2",
     "@zwave-js/core": "workspace:*",
-    "eslint-plugin-jsonc": "^3.4.2",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
-  "dependencies": {
-    "@oxlint/plugins": "^1.89.0"
+  "devDependencies": {
+    "@alcalzone/esm2cjs": "^1.4.2",
+    "@typescript/native": "npm:typescript@7.0.2",
+    "eslint-plugin-jsonc": "^3.4.2"
   }
 }

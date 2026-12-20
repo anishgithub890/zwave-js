@@ -41,13 +41,15 @@
     "test:ts": "vitest",
     "test:dirty": "tsx ../maintenance/src/resolveDirtyTests.ts --run"
   },
+  "dependencies": {
+    "ts-morph": "^28.0.0",
+    "typescript": "npm:@typescript/typescript6@6.0.2"
+  },
   "devDependencies": {
     "@typescript/native": "npm:typescript@7.0.2",
     "del-cli": "^7.0.0",
     "nano-spawn": "^2.1.0",
-    "ts-morph": "^28.0.0",
     "tsx": "^4.23.1",
-    "typescript": "npm:@typescript/typescript6@6.0.2",
     "vitest": "~4.0.18"
   }
 }

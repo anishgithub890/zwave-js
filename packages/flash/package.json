@@ -36,6 +36,7 @@
   },
   "dependencies": {
     "@zwave-js/core": "workspace:*",
+    "alcalzone-shared": "^5.0.0",
     "pathe": "^2.0.3",
     "yargs": "^18.0.0",
     "zwave-js": "workspace:*"

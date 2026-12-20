@@ -28,15 +28,19 @@
     "test": "node .build.mjs",
     "serve": "node .dev.mjs"
   },
+  "dependencies": {
+    "@zwave-js/bindings-browser": "workspace:^",
+    "@zwave-js/core": "workspace:*",
+    "@zwave-js/serial": "workspace:*",
+    "@zwave-js/shared": "workspace:*",
+    "alcalzone-shared": "^5.0.0",
+    "zwave-js": "workspace:*"
+  },
   "devDependencies": {
     "@types/w3c-web-serial": "^1.0.8",
     "@types/w3c-web-usb": "^1.0.14",
     "@typescript/native": "npm:typescript@7.0.2",
-    "@zwave-js/bindings-browser": "workspace:^",
-    "@zwave-js/core": "workspace:*",
-    "@zwave-js/shared": "workspace:*",
     "esbuild": "^0.28.2",
-    "esbuild-plugins-node-modules-polyfill": "^1.8.1",
-    "zwave-js": "workspace:*"
+    "esbuild-plugins-node-modules-polyfill": "^1.8.1"
   }
 }
